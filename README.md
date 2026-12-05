@@ -1,66 +1,51 @@
-# Kimi
+### `kimi@linux:~$ fastfetch`
 
-> `root@github:~# whoami`
->
-> Self-taught developer. I build tools for people who live for the speed.
+```text
+       .---.          kimi@github
+      /     \         -----------
+      \.@-@./         OS: Linux / Arch-based
+      /`\_/`\         Role: Backend & Systems Developer
+     //  _  \\        Uptime: 5+ years of coding
 
----
+    | \     )|_       Focus: High-load backends, Networking, CLI
+   /`\_`>  <_/ \      Location: Russia
+   \__/'---'\__/      Shell: zsh / bash
+```
 
-## `cat about.md`
-
-15 years old. Coding since 10.
-Based in Russia. Aiming for Google DeepMind.
-
-I don't write code for the sake of it. I build things for fans. Because when you build for people who truly care — you build with purpose.
-
----
-
-## `cat stack.md`
-
-| Layer | Tech |
-|-------|------|
-| **Core** | Java, JavaScript, TypeScript, Python, Go |
-| **Infra** | Docker, Kubernetes, Linux, GitHub Actions |
-| **Frontend** | HTML, CSS, Vite, Telegram WebApp |
+> Self-taught software engineer building backend services, network tools, and Telegram Mini Apps. Focused on clean architecture, performance, and practical automation.
 
 ---
 
-## `ls projects/`
+### `kimi@linux:~$ ls /usr/bin/stack`
 
-### `01` [INDY Carts](https://github.com/kimi-svga/IndyCarts)
-> Telegram card game for IndyCar fans.
-> Live economy, PvP seasons, clans, terminal interface.
->
-> `Python` · `aiogram` · `PostgreSQL` · `TypeScript` · `FastAPI`
-
-### `02` cat-terminal
-> Terminal engine for Telegram Mini Apps. Zero dependencies.
->
-> `TypeScript` · `Vite`
-
-### `03` catshub
-> Plugin registry for cat-terminal. `cats install <name>`.
->
-> `Go` · `TypeScript` · `K8s`
+* **Languages:** Python, Go, TypeScript, JavaScript, Java
+* **Backend & DB:** FastAPI, aiogram, PostgreSQL, REST API
+* **Frontend:** HTML5, CSS3, Vite, Telegram WebApp API
+* **Infrastructure:** Linux, Docker, Git, GitHub Actions *(learning Kubernetes)*
 
 ---
 
-## `cat focus.md`
+### `kimi@linux:~$ ls -la ~/projects`
 
-2026 focus:
-- Ship cat-terminal to npm
-- Build catshub registry
-- Go → production microservices
-- K8s → self-hosted cluster
-
----
-
-## `cat contact.md`
-
-- Telegram: [@P4Devl](https://t.me/P4Devl)
-- GitHub: [kimi-svga](https://github.com/kimi-svga)
+| Mode | Repository | Description | Stack |
+| :--- | :--- | :--- | :--- |
+| `drwxr-xr-x` | **[INDY Carts](https://github.com)** | Multiplayer Telegram card game for IndyCar fans with live economy, PvP seasons, and clans. | `Python` `aiogram` `FastAPI` `PostgreSQL` `TS` |
+| `drwxr-xr-x` | **[VCO-Project](https://github.com)** | own version control system. | `Rust` `Python` `Linux` |
 
 ---
 
-> *"I don't just write code. I build tools for people who live for the speed."*
-> — Kimi
+### `kimi@linux:~$ crontab -l`
+
+```text
+# 2026 Engineering Roadmap
+0 0 * * *  build --production-microservices --lang=go
+0 12 * * * deploy --self-hosted-k8s-cluster
+0 18 * * * contribute --open-source --pull-requests
+```
+
+---
+
+### `kimi@linux:~$ ss -tulnp | grep contact`
+
+* **Telegram:** [@P4Devl](https://t.me)
+* **GitHub:** [Kimi-svga](https://github.com)
